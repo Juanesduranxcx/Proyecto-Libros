@@ -5,7 +5,7 @@ Análisis estadístico y visual sobre los **550 registros** (**351 libros único
 ## Objetivo del Proyecto
 Explorar el comportamiento de los libros más exitosos de Amazon para identificar patrones de precios, consistencia de autores, estándares de calificación y participación de los lectores según el género literario (**Ficción** vs. **No Ficción**).
 
-## 📊 Hallazgos Principales
+## Hallazgos Principales
 * **Precios por género:** Los libros de **No Ficción** son consistentemente más caros que los de **Ficción** y concentran los precios atípicos más altos (llegando hasta los $105 USD).
 * **Precio dominante:** La mitad de los títulos únicos cuesta $12 USD o menos, siendo **$8 USD** el precio más frecuente en todo el ranking.
 * **Autores más constantes:** **Jeff Kinney** lidera el ranking con **12 apariciones** totales entre 2009 y 2019, seguido por Suzanne Collins, Rick Riordan y Gary Chapman (11 apariciones cada uno).
